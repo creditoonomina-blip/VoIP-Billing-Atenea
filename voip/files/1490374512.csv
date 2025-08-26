@@ -1,0 +1,508 @@
+1;United States ;29;60;5
+1204;Canada ;19;60;5
+1226331;Canada Northwest Territories ;21;60;5
+1242;Bahamas ;257;60;5
+1242357;Bahamas Mobile ;420;60;5
+1246;Barbados ;555;60;5
+124623;Barbados Mobile ;935;60;5
+1246776;Barbados Special Services ;5700;60;5
+1246777;Barbados Special Services ;5700;60;5
+1264;Anguilla ;507;60;5
+1264235;Anguilla Mobile ;550;60;5
+1268;Antigua And Barbuda ;817;60;5
+1268464;Antigua And Barbuda Mobile ;984;60;5
+1284;British Virgin Islands ;641;60;5
+1284440;British Virgin Islands Mobile ;845;60;5
+1340;United States Virgin Islands ;53;60;5
+1345;Cayman Islands ;383;60;5
+1345229;Cayman Islands Mobile ;785;60;5
+1441;Bermuda ;122;60;5
+1670;Northern Mariana Islands ;70;60;5
+1684;American Samoa ;101;60;5
+1705221;Canada Northwest Territories ;21;60;5
+1767;Dominica ;847;60;5
+1767225;Dominica Mobile ;927;60;5
+1787;Puerto Rico ;35;60;5
+1807252;Canada Northwest Territories ;21;60;5
+1808;United States Hawaii ;173;60;5
+1809;Dominican Republic ;89;60;5
+1809202;Dominican Republic Santo Domingo ;88;60;5
+1809204;Dominican Republic Mobile ;300;60;5
+1829;Dominican Republic ;89;60;5
+1849;Dominican Republic ;89;60;5
+1868;Trinidad And Tobago ;221;60;5
+1868401;Trinidad And Tobago Mobile ;749;60;5
+1876;Jamaica ;473;60;5
+187624;Jamaica Mobile Digicel ;743;60;5
+1907;United States Alaska ;161;60;5
+1939;Puerto Rico ;35;60;5
+20;Egypt ;347;60;5
+2010;Egypt Mobile ;438;60;5
+2011;Egypt Mobile Etisalat ;526;60;5
+2012;Egypt Mobile Mobinil ;420;60;5
+2016;Egypt Mobile ;438;60;5
+211;South Sudan ;1094;60;5
+2119;South Sudan Mobile ;1109;60;5
+213;Algeria ;1474;60;5
+2131;Algeria CAT ;275;60;5
+213657;Algeria Mobile ;1732;60;5
+220;Gambia ;5054;60;5
+2202;Gambia Mobile ;2599;60;5
+223;Mali ;858;60;5
+223202;Mali Bamako ;867;60;5
+223207;Mali Bamako ;867;60;5
+2236;Mali Mobile ;1621;60;5
+226;Burkina Faso ;763;60;5
+22651;Burkina Faso Mobile ;1486;60;5
+229;Benin ;1151;60;5
+22992;Benin Mobile BELL ;1106;60;5
+233;Ghana ;1144;60;5
+23328;Ghana Mobile ;1012;60;5
+234;Nigeria ;101;60;5
+234146;Nigeria Fixed VGC ;112;60;5
+234700;Nigeria Mobile ;133;60;5
+2347020;Nigeria Mobile ;133;60;5
+235;Chad ;1401;60;5
+235227;Chad Mobile ;2108;60;5
+235228;Chad Mobile ;2108;60;5
+2356;Chad Mobile Airtel ;2443;60;5
+2357;Chad Mobile ;2108;60;5
+2359;Chad Mobile Tigo ;2218;60;5
+236;Central African Republic ;1289;60;5
+23677;Central African Republic Mobile ;1678;60;5
+237;Cameroon ;478;60;5
+2373342;Cameroon Douala ;429;60;5
+2373343;Cameroon Douala ;429;60;5
+2376;Cameroon Mobile ;1402;60;5
+238;Cape Verde ;798;60;5
+23858;Cape Verde Mobile ;1168;60;5
+241;Gabon ;1725;60;5
+24102;Gabon Mobile ;1719;60;5
+242;Congo ;1626;60;5
+24201;Congo Mobile ;1907;60;5
+243;Democratic Republic Of The Congo ;1243;60;5
+24373;Democratic Republic Of The Congo Mobile ;1222;60;5
+244;Angola ;352;60;5
+24491;Angola Mobile ;255;60;5
+24492;Angola Mobile Unitel ;366;60;5
+24499;Angola Mobile ;255;60;5
+246;Diego Garcia ;2526;60;5
+24638;Diego Garcia Mobile ;1783;60;5
+247;Ascension ;2528;60;5
+2470;Ascension Special Services ;5700;60;5
+2471;Ascension Special Services ;5700;60;5
+247230024;Ascension Special Services ;5700;60;5
+2474019;Ascension Special Services ;5700;60;5
+2475;Ascension Special Services ;5700;60;5
+2476048;Ascension Special Services ;5700;60;5
+2476099;Ascension Special Services ;5700;60;5
+2476212;Ascension Special Services ;5700;60;5
+2476599;Ascension Special Services ;5700;60;5
+2476619;Ascension Special Services ;5700;60;5
+24778503;Ascension Special Services ;5700;60;5
+2478;Ascension Special Services ;5700;60;5
+2479;Ascension Special Services ;5700;60;5
+251;Ethiopia ;449;60;5
+25111;Ethiopia Addis Abeba ;503;60;5
+25191;Ethiopia Mobile ;455;60;5
+253;Djibouti ;1428;60;5
+2537;Djibouti Mobile ;1425;60;5
+254;Kenya ;754;60;5
+2547;Kenya Mobile ;741;60;5
+255;Tanzania ;1130;60;5
+25561;Tanzania Mobile ;1154;60;5
+257;Burundi ;1875;60;5
+25761;Burundi Mobile ;1975;60;5
+25768;Burundi Mobile ;1975;60;5
+25769;Burundi Mobile ;1975;60;5
+258;Mozambique ;214;60;5
+25882;Mozambique Mobile ;655;60;5
+25883;Mozambique Mobile ;655;60;5
+26095;Zambia Mobile Zamtel ;1489;60;5
+26096;Zambia Mobile MTN ;2054;60;5
+26097;Zambia Mobile Airtel ;1970;60;5
+263;Zimbabwe ;388;60;5
+26371;Zimbabwe Mobile NetOne ;1485;60;5
+26373;Zimbabwe Mobile ;1540;60;5
+26377;Zimbabwe Mobile Econet ;1969;60;5
+26378;Zimbabwe Mobile Econet ;1969;60;5
+267;Botswana ;262;60;5
+26773;Botswana Mobile ;269;60;5
+268;Swaziland ;149;60;5
+26876;Swaziland Mobile MTN ;498;60;5
+26877;Swaziland Mobile ;613;60;5
+26878;Swaziland Mobile MTN ;498;60;5
+269;Comoros ;1054;60;5
+2693;Comoros Mobile ;1479;60;5
+297;Aruba ;370;60;5
+29756;Aruba Mobile ;579;60;5
+29759;Aruba Mobile ;579;60;5
+297600;Aruba Mobile ;579;60;5
+297622;Aruba Mobile ;579;60;5
+297630;Aruba Mobile Digicel ;579;60;5
+297640;Aruba Mobile Digicel ;579;60;5
+297641;Aruba Mobile Digicel ;579;60;5
+29766;Aruba Mobile ;579;60;5
+29769;Aruba Mobile ;579;60;5
+29773;Aruba Mobile Digicel ;579;60;5
+29774;Aruba Mobile Digicel ;579;60;5
+29796;Aruba Mobile ;579;60;5
+29799;Aruba Mobile ;579;60;5
+298;Faroe Islands ;193;60;5
+29821;Faroe Islands Mobile ;354;60;5
+30;Greece ;66;60;5
+3021;Greece Athens ;43;60;5
+30212333;Greece Mobile ;86;60;5
+31;Netherlands ;43;60;5
+32;Belgium ;143;60;5
+321022;Belgium Fixed Proximus ;163;60;5
+324630;Belgium Mobile ;156;60;5
+33;France ;110;60;5
+3310041;France Fixed Free ;28;60;5
+3317008;France Fixed Alternative Networks ;27;60;5
+34;Spain ;24;60;5
+346;Spain Mobile ;72;60;5
+351;Portugal ;62;60;5
+3511691;Portugal Mobile Vodafone ;90;60;5
+3512120;Portugal Fixed MEO ;20;60;5
+353;Ireland ;26;60;5
+35389;Ireland Mobile ;168;60;5
+354;Iceland ;69;60;5
+3543803;Iceland Mobile ;85;60;5
+355;Albania ;758;60;5
+3554249;Albania Fixed Albtel ;710;60;5
+356;Malta ;46;60;5
+35672;Malta Mobile ;45;60;5
+357;Cyprus ;20;60;5
+357122;Cyprus Mobile ;112;60;5
+358;Finland ;102;60;5
+3584;Finland Mobile ;93;60;5
+359;Bulgaria ;28;60;5
+35924;Bulgaria Fixed OLO ;32;60;5
+35924845;Bulgaria Special Services ;5700;60;5
+35924846;Bulgaria Special Services ;5700;60;5
+35924925041;Bulgaria Special Services ;5700;60;5
+35956934;Bulgaria Special Services ;5700;60;5
+35990069;Bulgaria Special Services ;5700;60;5
+36;Hungary ;23;60;5
+361;Hungary Budapest ;23;60;5
+3620;Hungary Mobile Telenor ;109;60;5
+3630;Hungary Mobile T-Mobile ;112;60;5
+3631;Hungary Mobile ;103;60;5
+3670;Hungary Mobile Vodafone ;109;60;5
+372;Estonia ;54;60;5
+3725;Estonia Mobile ;1211;60;5
+374;Armenia ;779;60;5
+37449;Armenia Mobile ;981;60;5
+375;Belarus ;1507;60;5
+37517;Belarus Minsk ;1504;60;5
+37525;Belarus Mobile ;1487;60;5
+37526;Belarus Special services ;1507;60;5
+37529;Belarus Mobile ;1487;60;5
+37533;Belarus Mobile TYPE_A ;1496;60;5
+37544;Belarus Mobile TYPE_A ;1496;60;5
+375602;Belarus Special services ;1507;60;5
+376;Andorra ;65;60;5
+3763;Andorra Mobile ;564;60;5
+3764;Andorra Mobile ;564;60;5
+3765;Andorra Mobile ;564;60;5
+3766;Andorra Mobile ;564;60;5
+377;Monaco ;1259;60;5
+3774;Monaco Mobile Kosovo ;1500;60;5
+377654;Monaco Mobile ;1218;60;5
+377870;Monaco Fixed OLO ;290;60;5
+3779880;Monaco Fixed OLO ;290;60;5
+380;Ukraine ;515;60;5
+38065;Ukraine Crimea ;528;60;5
+38069;Ukraine Crimea ;528;60;5
+385;Croatia ;248;60;5
+385901;Croatia Mobile ;562;60;5
+387;Bosnia And Herzegovina ;645;60;5
+3873020;Bosnia And Herzegovina BH Telecom ;671;60;5
+38730481;Bosnia And Herzegovina m:tel ;664;60;5
+39;Italy ;100;60;5
+39311;Italy Mobile ;361;60;5
+40;Romania ;64;60;5
+40701;Romania Mobile ;73;60;5
+41;Switzerland ;583;60;5
+4174;Switzerland Mobile ;1995;60;5
+420;Czech Republic ;54;60;5
+420703;Czech Republic Mobile ;221;60;5
+43;Austria ;60;60;5
+43651;Austria Mobile ;409;60;5
+44;United Kingdom ;42;60;5
+4420;United Kingdom London ;37;60;5
+4473780;United Kingdom Mobile ;824;60;5
+45;Denmark ;35;60;5
+452;Denmark Mobile ;61;60;5
+46;Sweden ;19;60;5
+46676;Sweden Mobile ;62;60;5
+47;Norway ;34;60;5
+474;Norway Mobile ;68;60;5
+48;Poland ;54;60;5
+49;Germany ;28;60;5
+49150;Germany Mobile ;122;60;5
+4932;Germany IP Phone ;108;60;5
+500;Falkland Islands ;2206;60;5
+5005;Falkland Islands Mobile ;2428;60;5
+5006;Falkland Islands Mobile ;2428;60;5
+501;Belize ;1007;60;5
+50160;Belize Mobile ;918;60;5
+502;Guatemala ;55;60;5
+50234;Guatemala Mobile Movistar ;55;60;5
+5024;Guatemala Mobile ;55;60;5
+50241;Guatemala Mobile Claro ;55;60;5
+5025;Guatemala Mobile ;55;60;5
+503;El Salvador ;55;60;5
+503630;El Salvador Mobile Claro ;55;60;5
+5037;El Salvador Mobile ;55;60;5
+504;Honduras ;548;60;5
+5043;Honduras Mobile ;668;60;5
+504314;Honduras Mobile Claro ;613;60;5
+505;Nicaragua ;576;60;5
+505550;Nicaragua Mobile ;900;60;5
+50575;Nicaragua Mobile Movistar ;950;60;5
+50576;Nicaragua Mobile Movistar ;950;60;5
+506;Costa Rica ;89;60;5
+50650;Costa Rica Mobile ;220;60;5
+50657;Costa Rica Mobile ;220;60;5
+5066;Costa Rica Mobile Movistar ;312;60;5
+5067;Costa Rica Mobile Claro ;235;60;5
+5068;Costa Rica Mobile ;220;60;5
+507;Panama ;86;60;5
+5076;Panama Mobile ;450;60;5
+50760;Panama Mobile Digicel ;450;60;5
+507634;Panama Mobile C&W ;434;60;5
+507635;Panama Mobile Movistar ;450;60;5
+509;Haiti ;983;60;5
+509251;Haiti Haitel ;1046;60;5
+509281;Haiti Mobile Digicel ;1058;60;5
+51;Peru ;40;60;5
+5112;Peru Lima ;18;60;5
+514129;Peru High Cost ;41;60;5
+519;Peru Mobile ;103;60;5
+519320;Peru Mobile Claro ;101;60;5
+5194180;Peru Mobile Telefonica ;87;60;5
+52;Mexico ;210;60;5
+521;Mexico Mobile ;38;60;5
+5281;Mexico Monterrey ;16;60;5
+53;Cuba ;2700;60;5
+531;Curazao;330;60;5
+535;Cuba Mobile ;2700;60;5
+537264;Cuba Mobile ;2700;60;5
+53775;Cuba Mobile ;2700;60;5
+5399;Cuba Guantanamo ;2621;60;5
+54;Argentina ;77;60;5
+5411;Argentina Buenos Aires ;23;60;5
+54115519;Argentina Special Services ;5700;60;5
+54116261;Argentina Special Services TYPE_A ;5700;60;5
+54221;Argentina Corridor ;43;60;5
+54223;Argentina Corridor ;43;60;5
+54230;Argentina Corridor ;43;60;5
+54232;Argentina Corridor ;43;60;5
+54236;Argentina Corridor ;43;60;5
+54249;Argentina Corridor ;43;60;5
+54261;Argentina Corridor ;43;60;5
+54266;Argentina Corridor ;43;60;5
+54291;Argentina Corridor ;43;60;5
+542954;Argentina Corridor ;43;60;5
+54299;Argentina Corridor ;43;60;5
+54341;Argentina Corridor ;43;60;5
+54342;Argentina Corridor ;43;60;5
+543489;Argentina Corridor ;43;60;5
+54351;Argentina Corridor ;43;60;5
+543571;Argentina Corridor ;43;60;5
+543624;Argentina Corridor ;43;60;5
+54381;Argentina Corridor ;43;60;5
+549;Argentina Mobile ;318;60;5
+55;Brazil ;71;60;5
+55112;Brazil Sao Paulo ;26;60;5
+55113;Brazil Sao Paulo ;26;60;5
+55114;Brazil Sao Paulo ;26;60;5
+55115;Brazil Sao Paulo ;26;60;5
+55117;Brazil Mobile ;94;60;5
+5512;Brazil State of Sao Paulo ;36;60;5
+5513;Brazil State of Sao Paulo ;36;60;5
+5514;Brazil State of Sao Paulo ;36;60;5
+5515;Brazil State of Sao Paulo ;36;60;5
+5516;Brazil State of Sao Paulo ;36;60;5
+5517;Brazil State of Sao Paulo ;36;60;5
+5518;Brazil State of Sao Paulo ;36;60;5
+5519;Brazil Campinas ;29;60;5
+5521;Brazil Rio ;26;60;5
+5527;Brazil Vitoria ;29;60;5
+5531;Brazil Belo Horizonte ;27;60;5
+55331;Brazil Governador ;28;60;5
+5541;Brazil Curitiba ;30;60;5
+5548;Brazil Florianopolis ;29;60;5
+5561;Brazil Brasilia ;28;60;5
+5562;Brazil Goiania ;27;60;5
+5581;Brazil Recife ;28;60;5
+56;Chile ;55;60;5
+562;Chile Santiago ;55;60;5
+562196;Chile Rural ;55;60;5
+562197;Chile Rural ;55;60;5
+569;Chile Mobile ;55;60;5
+57;colombia;35;60;10
+571;colombia;35;60;10
+572;colombia;35;60;10
+573;Colombia Mobile ;35;60;10
+574;colombia;35;60;10
+575;colombia;35;60;10
+576;colombia;35;60;10
+577;colombia;35;60;10
+578;colombia;35;60;10
+58;Venezuela;50;60;5
+584;Venezuela Mobile;50;60;5
+591;Bolivia ;55;60;5
+591220;Bolivia La Paz ;55;60;5
+591330;Bolivia Santa Cruz ;55;60;5
+591440;Bolivia Cochabamba ;55;60;5
+59167;Bolivia Mobile Entel ;55;60;5
+59169;Bolivia Mobile TIGO ;55;60;5
+592;Guyana ;1098;60;5
+592605;Guyana Mobile ;1105;60;5
+593;Ecuador ;460;60;5
+593222;Ecuador Quito ;460;60;5
+593270;Ecuador Fixed Etapa ;350;60;5
+5939;Ecuador Mobile ;460;60;5
+593939;Ecuador Mobile Claro ;460;60;5
+5939586;Ecuador Mobile Movistar ;460;60;5
+595;Paraguay ;133;60;5
+59594;Paraguay Mobile ;143;60;5
+595971;Paraguay Mobile Personal ;81;60;5
+598;Uruguay ;231;60;5
+5982;Uruguay Montevideo ;151;60;5
+5989;Uruguay Mobile ;616;60;5
+59891;Uruguay Mobile Antel ;608;60;5
+59892;Uruguay Mobile Antel ;608;60;5
+59893;Uruguay Mobile Movistar ;432;60;5
+59894;Uruguay Mobile Movistar ;432;60;5
+59895;Uruguay Mobile Movistar ;432;60;5
+59896;Uruguay Mobile Claro ;342;60;5
+59897;Uruguay Mobile Claro ;342;60;5
+59898;Uruguay Mobile Antel ;608;60;5
+59899;Uruguay Mobile Antel ;608;60;5
+599;Netherlands Antilles ;397;60;5
+5993181;Netherlands Antilles Mobile ;518;60;5
+61;Australia ;81;60;5
+6116;Australia Mobile ;117;60;5
+61261;Australia City Group ;52;60;5
+6142;Australia Mobile ;117;60;5
+62;Indonesia ;169;60;5
+6222;Indonesia Bandung ;130;60;5
+63;Philippines ;446;60;5
+632220;Philippines BayanTel ;452;60;5
+64;New Zealand ;49;60;5
+6420;New Zealand Mobile ;157;60;5
+65;Singapore ;29;60;5
+658;Singapore Mobile ;29;60;5
+66;Thailand ;35;60;5
+6660;Thailand Mobile ;83;60;5
+6721;Antarctica ;3280;60;5
+673;Brunei ;98;60;5
+673228;Brunei Mobile ;127;60;5
+67371;Brunei Mobile ;127;60;5
+67372;Brunei Mobile ;127;60;5
+67377;Brunei Mobile ;127;60;5
+6738;Brunei Mobile ;127;60;5
+679;Fiji ;1128;60;5
+67958;Fiji Mobile ;1063;60;5
+682;Cook Islands ;3108;60;5
+6825;Cook Islands Mobile ;2852;60;5
+685;Western Samoa ;5457;60;5
+7;Russia - Fixed ;122;60;5
+7010;Russia ;116;60;5
+793;Russia - Mobile Megafon ;162;60;5
+81;Japan ;73;60;5
+8150;Japan IP Phone ;73;60;5
+8170;Japan Mobile ;142;60;5
+82;South Korea ;54;60;5
+82102;South Korea Mobile ;67;60;5
+8412;Viet Nam Mobile ;284;60;5
+84186;Viet Nam Mobile ;284;60;5
+850;North Korea ;1718;60;5
+852;Hong Kong ;69;60;5
+85217;Hong Kong Mobile ;88;60;5
+855;Cambodia ;230;60;5
+8551;Cambodia Mobile ;225;60;5
+855236;Cambodia Fixed Viettel ;289;60;5
+86;China ;34;60;5
+8613;China Mobile ;34;60;5
+880;Bangladesh ;117;60;5
+88011;Bangladesh Mobile ;117;60;5
+8802;Bangladesh Dhaka ;118;60;5
+88031;Bangladesh Chittagong ;125;60;5
+88213;International Networks Emsat ;7259;60;5
+88228;International Networks T-SYSTEMS DEU ;46;60;5
+8822830;International Networks Special Services T-SYSTEMS DEU ;5700;60;5
+88234;International Networks - Global Networks ;1288;60;5
+882340;International Networks Global Networks ;1288;60;5
+882341;International Networks Global Networks ;1288;60;5
+882342;International Networks Global Networks ;1288;60;5
+882343;International Networks Global Networks ;1288;60;5
+882344;International Networks Global Networks ;1288;60;5
+882345;International Networks Global Networks ;1288;60;5
+882346;International Networks TPG ;1288;60;5
+882347;International Networks Global Networks ;1288;60;5
+882348;International Networks Global Networks ;1288;60;5
+882349;International Networks Special Services Global Networks ;5700;60;5
+88238;International Networks ELLIPSO ;2446;60;5
+88239;International Networks Vodafone ;84;60;5
+88242;International Networks - SEANET ;6892;60;5
+88299;International Networks Aero Mobile ;7219;60;5
+883120;International Networks 1 Telenor ;188;60;5
+883130;International Networks 1 Orange ;145;60;5
+883140;International Networks 1 MTT ;86;60;5
+8835100;International Networks 1 Voxbone ;91;60;5
+886;Taiwan ;346;60;5
+886906;Taiwan Mobile ;381;60;5
+90;Turkey ;396;60;5
+90212;Turkey Istanbul ;110;60;5
+90216;Turkey Istanbul ;110;60;5
+90232;Turkey Izmir ;102;60;5
+90242;Turkey Antalya ;101;60;5
+90312;Turkey Ankara ;100;60;5
+90444;Turkey 444 Services ;125;60;5
+9051;Turkey Mobile ;164;60;5
+91;India ;30;60;5
+91700;India Mobile ;32;60;5
+91790;India Ahmedabad ;32;60;5
+91802;India Bangalore ;32;60;5
+92;Pakistan ;181;60;5
+9251;Pakistan Islamabad ;181;60;5
+93;Afghanistan ;878;60;5
+9374;Afghanistan Mobile ;580;60;5
+9594 ;Guyana;880;60;10
+962;Jordan ;476;60;5
+962745;Jordan Mobile ;408;60;5
+963;Syria ;292;60;5
+96392;Syria Mobile ;496;60;5
+964;Iraq ;577;60;5
+9641;Iraq Baghdad ;606;60;5
+967;Yemen ;643;60;5
+96770;Yemen Mobile ;637;60;5
+970;Palestine ;687;60;5
+97056;Palestine Mobile ;779;60;5
+97059;Palestine Mobile ;779;60;5
+971;United Arab Emirates ;676;60;5
+9715;United Arab Emirates Mobile ;716;60;5
+972;Israel ;22;60;5
+972151;Israel Mobile ;86;60;5
+973;Bahrain ;427;60;5
+9737111;Bahrain Boadband Telecom ;315;60;5
+974;Qatar ;682;60;5
+97431;Qatar Mobile ;741;60;5
+975;Bhutan ;232;60;5
+97516;Bhutan Mobile ;222;60;5
+976;Mongolia ;75;60;5
+97650;Mongolia Mobile ;77;60;5
+977;Nepal ;450;60;5
+9771;Nepal Kathmandu ;462;60;5
+977960;Nepal Mobile ;469;60;5
+98;Iran ;488;60;5
+9891;Iran Mobile ;607;60;5
+994;Azerbaijan ;1305;60;5
+994400;Azerbaijan Mobile ;1439;60;5
+995;Georgia ;528;60;5
+9955;Georgia Mobile ;888;60;5

@@ -1,0 +1,54 @@
+@font-face {
+    font-family: "Digital";
+    font-style: normal;
+    font-weight: normal;
+    src: local("?"), url("../vendors/digitalfont/DS-DIGI.TTF") format("ttf"), url("../vendors/digitalfont/DS-DIGI.TTF") format("truetype");
+}
+
+.digital {
+
+	font-family: Digital;
+	font-size: 30px !important;
+
+}
+
+.digitalbig {
+
+	font-family: Digital;
+	font-size: 40px !important;
+
+}
+
+.digitalinit {
+
+	font-family: Digital;
+	font-size: 70px !important;
+
+}
+
+
+
+
+.timebar {
+
+    background-color: #00a8ff !important;
+    border-color: #00a8ff !important;
+    color: #fff;
+    font-weight: 800;
+    font-size: 20px;
+    display: block;
+}
+
+.electronica {
+    
+    font-weight: bold;
+    font-size: 40px !important;;
+    display: block;
+}
+
+.montos {
+    
+    font-weight: bold;
+    font-size: 30px !important;;
+    display: block;
+}

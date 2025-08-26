@@ -1,0 +1,483 @@
+14;1;United States ;9;1;5
+14;1204;Canada ;9;1;5
+14;1226331;Canada Northwest Territories ;9;1;5
+14;1242;Bahamas ;257;1;5
+14;1242357;Bahamas Mobile ;420;1;5
+14;1246;Barbados ;555;1;5
+14;124623;Barbados Mobile ;935;1;5
+14;1246776;Barbados Special Services ;5700;1;5
+14;1246777;Barbados Special Services ;5700;1;5
+14;1264;Anguilla ;507;1;5
+14;1264235;Anguilla Mobile ;550;1;5
+14;1268;Antigua And Barbuda ;817;1;5
+14;1268464;Antigua And Barbuda Mobile ;984;1;5
+14;1284;British Virgin Islands ;641;1;5
+14;1284440;British Virgin Islands Mobile ;845;1;5
+14;1340;United States Virgin Islands ;53;1;5
+14;1345;Cayman Islands ;383;1;5
+14;1345229;Cayman Islands Mobile ;785;1;5
+14;1441;Bermuda ;122;1;5
+14;1670;Northern Mariana Islands ;70;1;5
+14;1684;American Samoa ;101;1;5
+14;1705221;Canada Northwest Territories ;21;1;5
+14;1767;Dominica ;847;1;5
+14;1767225;Dominica Mobile ;927;1;5
+14;1787;Puerto Rico ;35;1;5
+14;1807252;Canada Northwest Territories ;21;1;5
+14;1808;United States Hawaii ;173;1;5
+14;1809;Dominican Republic ;89;1;5
+14;1809202;Dominican Republic Santo Domingo ;88;1;5
+14;1809204;Dominican Republic Mobile ;300;1;5
+14;1829;Dominican Republic ;89;1;5
+14;1849;Dominican Republic ;89;1;5
+14;1868;Trinidad And Tobago ;221;1;5
+14;1868401;Trinidad And Tobago Mobile ;749;1;5
+14;1876;Jamaica ;473;1;5
+14;187624;Jamaica Mobile Digicel ;743;1;5
+14;1907;United States Alaska ;161;1;5
+14;1939;Puerto Rico ;9;1;5
+14;20;Egypt ;347;1;5
+14;2010;Egypt Mobile ;438;1;5
+14;2011;Egypt Mobile Etisalat ;526;1;5
+14;2012;Egypt Mobile Mobinil ;420;1;5
+14;2016;Egypt Mobile ;438;1;5
+14;211;South Sudan ;1094;1;5
+14;2119;South Sudan Mobile ;1109;1;5
+14;213;Algeria ;1474;1;5
+14;2131;Algeria CAT ;275;1;5
+14;213657;Algeria Mobile ;1732;1;5
+14;220;Gambia ;5054;1;5
+14;2202;Gambia Mobile ;2599;1;5
+14;223;Mali ;858;1;5
+14;223202;Mali Bamako ;867;1;5
+14;223207;Mali Bamako ;867;1;5
+14;2236;Mali Mobile ;1621;1;5
+14;226;Burkina Faso ;763;1;5
+14;22651;Burkina Faso Mobile ;1486;1;5
+14;229;Benin ;1151;1;5
+14;22992;Benin Mobile BELL ;1106;1;5
+14;233;Ghana ;1144;1;5
+14;23328;Ghana Mobile ;1012;1;5
+14;234;Nigeria ;101;1;5
+14;234146;Nigeria Fixed VGC ;112;1;5
+14;234700;Nigeria Mobile ;133;1;5
+14;2347020;Nigeria Mobile ;133;1;5
+14;235;Chad ;1401;1;5
+14;235227;Chad Mobile ;2108;1;5
+14;235228;Chad Mobile ;2108;1;5
+14;2356;Chad Mobile Airtel ;2443;1;5
+14;2357;Chad Mobile ;2108;1;5
+14;2359;Chad Mobile Tigo ;2218;1;5
+14;236;Central African Republic ;1289;1;5
+14;23677;Central African Republic Mobile ;1678;1;5
+14;237;Cameroon ;478;1;5
+14;2373342;Cameroon Douala ;429;1;5
+14;2373343;Cameroon Douala ;429;1;5
+14;2376;Cameroon Mobile ;1402;1;5
+14;238;Cape Verde ;798;1;5
+14;23858;Cape Verde Mobile ;1168;1;5
+14;241;Gabon ;1725;1;5
+14;24102;Gabon Mobile ;1719;1;5
+14;242;Congo ;1626;1;5
+14;24201;Congo Mobile ;1907;1;5
+14;243;Democratic Republic Of The Congo ;1243;1;5
+14;24373;Democratic Republic Of The Congo Mobile ;1222;1;5
+14;244;Angola ;352;1;5
+14;24491;Angola Mobile ;255;1;5
+14;24492;Angola Mobile Unitel ;366;1;5
+14;24499;Angola Mobile ;255;1;5
+14;246;Diego Garcia ;2526;1;5
+14;24638;Diego Garcia Mobile ;1783;1;5
+14;247;Ascension ;2528;1;5
+14;2470;Ascension Special Services ;5700;1;5
+14;2471;Ascension Special Services ;5700;1;5
+14;247230024;Ascension Special Services ;5700;1;5
+14;2474019;Ascension Special Services ;5700;1;5
+14;2475;Ascension Special Services ;5700;1;5
+14;2476048;Ascension Special Services ;5700;1;5
+14;2476099;Ascension Special Services ;5700;1;5
+14;2476212;Ascension Special Services ;5700;1;5
+14;2476599;Ascension Special Services ;5700;1;5
+14;2476619;Ascension Special Services ;5700;1;5
+14;24778503;Ascension Special Services ;5700;1;5
+14;2478;Ascension Special Services ;5700;1;5
+14;2479;Ascension Special Services ;5700;1;5
+14;251;Ethiopia ;449;1;5
+14;25111;Ethiopia Addis Abeba ;503;1;5
+14;25191;Ethiopia Mobile ;455;1;5
+14;253;Djibouti ;1428;1;5
+14;2537;Djibouti Mobile ;1425;1;5
+14;254;Kenya ;754;1;5
+14;2547;Kenya Mobile ;741;1;5
+14;255;Tanzania ;1130;1;5
+14;25561;Tanzania Mobile ;1154;1;5
+14;257;Burundi ;1875;1;5
+14;25761;Burundi Mobile ;1975;1;5
+14;25768;Burundi Mobile ;1975;1;5
+14;25769;Burundi Mobile ;1975;1;5
+14;258;Mozambique ;214;1;5
+14;25882;Mozambique Mobile ;655;1;5
+14;25883;Mozambique Mobile ;655;1;5
+14;26095;Zambia Mobile Zamtel ;1489;1;5
+14;26096;Zambia Mobile MTN ;2054;1;5
+14;26097;Zambia Mobile Airtel ;1970;1;5
+14;263;Zimbabwe ;388;1;5
+14;26371;Zimbabwe Mobile NetOne ;1485;1;5
+14;26373;Zimbabwe Mobile ;1540;1;5
+14;26377;Zimbabwe Mobile Econet ;1969;1;5
+14;26378;Zimbabwe Mobile Econet ;1969;1;5
+14;267;Botswana ;262;1;5
+14;26773;Botswana Mobile ;269;1;5
+14;268;Swaziland ;149;1;5
+14;26876;Swaziland Mobile MTN ;498;1;5
+14;26877;Swaziland Mobile ;613;1;5
+14;26878;Swaziland Mobile MTN ;498;1;5
+14;269;Comoros ;1054;1;5
+14;2693;Comoros Mobile ;1479;1;5
+14;297;Aruba ;370;1;5
+14;29756;Aruba Mobile ;881;1;5
+14;29759;Aruba Mobile ;881;1;5
+14;297600;Aruba Mobile ;881;1;5
+14;297622;Aruba Mobile ;881;1;5
+14;297630;Aruba Mobile Digicel ;869;1;5
+14;297640;Aruba Mobile Digicel ;869;1;5
+14;297641;Aruba Mobile Digicel ;869;1;5
+14;29766;Aruba Mobile ;881;1;5
+14;29769;Aruba Mobile ;881;1;5
+14;29773;Aruba Mobile Digicel ;869;1;5
+14;29774;Aruba Mobile Digicel ;869;1;5
+14;29796;Aruba Mobile ;881;1;5
+14;29799;Aruba Mobile ;881;1;5
+14;298;Faroe Islands ;193;1;5
+14;29821;Faroe Islands Mobile ;354;1;5
+14;30;Greece ;66;1;5
+14;3021;Greece Athens ;43;1;5
+14;30212333;Greece Mobile ;86;1;5
+14;31;Netherlands ;43;1;5
+14;32;Belgium ;143;1;5
+14;321022;Belgium Fixed Proximus ;163;1;5
+14;324630;Belgium Mobile ;156;1;5
+14;33;France ;265;1;5
+14;3310041;France Fixed Free ;28;1;5
+14;3317008;France Fixed Alternative Networks ;27;1;5
+14;34;Spain ;24;1;5
+14;346;Spain Mobile ;72;1;5
+14;351;Portugal ;62;1;5
+14;3511691;Portugal Mobile Vodafone ;90;1;5
+14;3512120;Portugal Fixed MEO ;20;1;5
+14;353;Ireland ;26;1;5
+14;35389;Ireland Mobile ;168;1;5
+14;354;Iceland ;69;1;5
+14;3543803;Iceland Mobile ;85;1;5
+14;355;Albania ;758;1;5
+14;3554249;Albania Fixed Albtel ;710;1;5
+14;356;Malta ;46;1;5
+14;35672;Malta Mobile ;45;1;5
+14;357;Cyprus ;20;1;5
+14;357122;Cyprus Mobile ;112;1;5
+14;358;Finland ;102;1;5
+14;3584;Finland Mobile ;93;1;5
+14;359;Bulgaria ;28;1;5
+14;35924;Bulgaria Fixed OLO ;32;1;5
+14;35924845;Bulgaria Special Services ;5700;1;5
+14;35924846;Bulgaria Special Services ;5700;1;5
+14;35924925041;Bulgaria Special Services ;5700;1;5
+14;35956934;Bulgaria Special Services ;5700;1;5
+14;35990069;Bulgaria Special Services ;5700;1;5
+14;36;Hungary ;23;1;5
+14;361;Hungary Budapest ;23;1;5
+14;3620;Hungary Mobile Telenor ;109;1;5
+14;3630;Hungary Mobile T-Mobile ;112;1;5
+14;3631;Hungary Mobile ;103;1;5
+14;3670;Hungary Mobile Vodafone ;109;1;5
+14;372;Estonia ;54;1;5
+14;3725;Estonia Mobile ;1211;1;5
+14;374;Armenia ;779;1;5
+14;37449;Armenia Mobile ;981;1;5
+14;375;Belarus ;1507;1;5
+14;37517;Belarus Minsk ;1504;1;5
+14;37525;Belarus Mobile ;1487;1;5
+14;37526;Belarus Special services ;1507;1;5
+14;37529;Belarus Mobile ;1487;1;5
+14;37533;Belarus Mobile TYPE_A ;1496;1;5
+14;37544;Belarus Mobile TYPE_A ;1496;1;5
+14;375602;Belarus Special services ;1507;1;5
+14;376;Andorra ;65;1;5
+14;3763;Andorra Mobile ;564;1;5
+14;3764;Andorra Mobile ;564;1;5
+14;3765;Andorra Mobile ;564;1;5
+14;3766;Andorra Mobile ;564;1;5
+14;377;Monaco ;1259;1;5
+14;3774;Monaco Mobile Kosovo ;1500;1;5
+14;377654;Monaco Mobile ;1218;1;5
+14;377870;Monaco Fixed OLO ;290;1;5
+14;3779880;Monaco Fixed OLO ;290;1;5
+14;380;Ukraine ;515;1;5
+14;38065;Ukraine Crimea ;528;1;5
+14;38069;Ukraine Crimea ;528;1;5
+14;385;Croatia ;248;1;5
+14;385901;Croatia Mobile ;562;1;5
+14;387;Bosnia And Herzegovina ;645;1;5
+14;3873020;Bosnia And Herzegovina BH Telecom ;671;1;5
+14;38730481;Bosnia And Herzegovina m:tel ;664;1;5
+14;39;Italy ;100;1;5
+14;39311;Italy Mobile ;361;1;5
+14;40;Romania ;64;1;5
+14;40701;Romania Mobile ;73;1;5
+14;41;Switzerland ;583;1;5
+14;4174;Switzerland Mobile ;1995;1;5
+14;420;Czech Republic ;54;1;5
+14;420703;Czech Republic Mobile ;221;1;5
+14;43;Austria ;60;1;5
+14;43651;Austria Mobile ;409;1;5
+14;44;United Kingdom ;42;1;5
+14;4420;United Kingdom London ;37;1;5
+14;4473780;United Kingdom Mobile ;824;1;5
+14;45;Denmark ;35;1;5
+14;452;Denmark Mobile ;61;1;5
+14;46;Sweden ;19;1;5
+14;46676;Sweden Mobile ;62;1;5
+14;47;Norway ;34;1;5
+14;474;Norway Mobile ;68;1;5
+14;48;Poland ;54;1;5
+14;49;Germany ;28;1;5
+14;49150;Germany Mobile ;122;1;5
+14;4932;Germany IP Phone ;108;1;5
+14;500;Falkland Islands ;2206;1;5
+14;5005;Falkland Islands Mobile ;2428;1;5
+14;5006;Falkland Islands Mobile ;2428;1;5
+14;501;Belize ;1007;1;5
+14;50160;Belize Mobile ;918;1;5
+14;502;Guatemala ;583;1;5
+14;50234;Guatemala Mobile Movistar ;594;1;5
+14;5024;Guatemala Mobile ;332;1;5
+14;50241;Guatemala Mobile Claro ;493;1;5
+14;5025;Guatemala Mobile ;332;1;5
+14;503;El Salvador ;757;1;5
+14;503630;El Salvador Mobile Claro ;644;1;5
+14;5037;El Salvador Mobile ;775;1;5
+14;504;Honduras ;548;1;5
+14;5043;Honduras Mobile ;668;1;5
+14;504314;Honduras Mobile Claro ;613;1;5
+14;505;Nicaragua ;576;1;5
+14;505550;Nicaragua Mobile ;1004;1;5
+14;50575;Nicaragua Mobile Movistar ;1023;1;5
+14;50576;Nicaragua Mobile Movistar ;1023;1;5
+14;506;Costa Rica ;89;1;5
+14;50650;Costa Rica Mobile ;220;1;5
+14;50657;Costa Rica Mobile ;220;1;5
+14;5066;Costa Rica Mobile Movistar ;312;1;5
+14;5067;Costa Rica Mobile Claro ;235;1;5
+14;5068;Costa Rica Mobile ;220;1;5
+14;507;Panama ;86;1;5
+14;5076;Panama Mobile ;487;1;5
+14;50760;Panama Mobile Digicel ;509;1;5
+14;507634;Panama Mobile C&W ;434;1;5
+14;507635;Panama Mobile Movistar ;497;1;5
+14;509;Haiti ;983;1;5
+14;509251;Haiti Haitel ;1046;1;5
+14;509281;Haiti Mobile Digicel ;1058;1;5
+14;51;Peru ;40;1;5
+14;5112;Peru Lima ;18;1;5
+14;514129;Peru High Cost ;41;1;5
+14;519;Peru Mobile ;103;1;5
+14;519320;Peru Mobile Claro ;101;1;5
+14;5194180;Peru Mobile Telefonica ;87;1;5
+14;52;Mexico ;210;1;5
+14;521;Mexico Mobile ;38;1;5
+14;5281;Mexico Monterrey ;16;1;5
+14;53;Cuba ;3112;1;5
+14;535;Cuba Mobile ;3164;1;5
+14;537264;Cuba Mobile ;3164;1;5
+14;53775;Cuba Mobile ;3164;1;5
+14;5399;Cuba Guantanamo ;2621;1;5
+14;54;Argentina ;77;1;5
+14;5411;Argentina Buenos Aires ;23;1;5
+14;54115519;Argentina Special Services ;5700;1;5
+14;54116261;Argentina Special Services TYPE_A ;5700;1;5
+14;54221;Argentina Corridor ;43;1;5
+14;54223;Argentina Corridor ;43;1;5
+14;54230;Argentina Corridor ;43;1;5
+14;54232;Argentina Corridor ;43;1;5
+14;54236;Argentina Corridor ;43;1;5
+14;54249;Argentina Corridor ;43;1;5
+14;54261;Argentina Corridor ;43;1;5
+14;54266;Argentina Corridor ;43;1;5
+14;54291;Argentina Corridor ;43;1;5
+14;542954;Argentina Corridor ;43;1;5
+14;54299;Argentina Corridor ;43;1;5
+14;54341;Argentina Corridor ;43;1;5
+14;54342;Argentina Corridor ;43;1;5
+14;543489;Argentina Corridor ;43;1;5
+14;54351;Argentina Corridor ;43;1;5
+14;543571;Argentina Corridor ;43;1;5
+14;543624;Argentina Corridor ;43;1;5
+14;54381;Argentina Corridor ;43;1;5
+14;549;Argentina Mobile ;318;1;5
+14;55;Brazil ;71;1;5
+14;55112;Brazil Sao Paulo ;26;1;5
+14;55113;Brazil Sao Paulo ;26;1;5
+14;55114;Brazil Sao Paulo ;26;1;5
+14;55115;Brazil Sao Paulo ;26;1;5
+14;55117;Brazil Mobile ;94;1;5
+14;5512;Brazil State of Sao Paulo ;36;1;5
+14;5513;Brazil State of Sao Paulo ;36;1;5
+14;5514;Brazil State of Sao Paulo ;36;1;5
+14;5515;Brazil State of Sao Paulo ;36;1;5
+14;5516;Brazil State of Sao Paulo ;36;1;5
+14;5517;Brazil State of Sao Paulo ;36;1;5
+14;5518;Brazil State of Sao Paulo ;36;1;5
+14;5519;Brazil Campinas ;29;1;5
+14;5521;Brazil Rio ;26;1;5
+14;5527;Brazil Vitoria ;29;1;5
+14;5531;Brazil Belo Horizonte ;27;1;5
+14;55331;Brazil Governador ;28;1;5
+14;5541;Brazil Curitiba ;30;1;5
+14;5548;Brazil Florianopolis ;29;1;5
+14;5561;Brazil Brasilia ;28;1;5
+14;5562;Brazil Goiania ;27;1;5
+14;5581;Brazil Recife ;28;1;5
+14;56;Chile ;67;1;5
+14;5611;Chile Special Services ;5700;1;5
+14;5615;Chile Special Services ;5700;1;5
+14;562;Chile Santiago ;46;1;5
+14;562196;Chile Rural ;69;1;5
+14;562197;Chile Rural ;69;1;5
+14;56322100;Chile Special Services ;5700;1;5
+14;5632255;Chile Special Services ;5700;1;5
+14;56421972124;Chile Special Services ;5700;1;5
+14;5645197;Chile Special Services ;5700;1;5
+14;569;Chile Mobile ;58;1;5
+14;57;Colombia ;15;60;5
+14;57305;Colombia Mobile ;15;60;5
+14;58;Venezuela;15;1;5
+14;584;Venezuela Mobile;15;1;5
+14;591;Bolivia ;460;1;5
+14;591220;Bolivia La Paz ;449;1;5
+14;591330;Bolivia Santa Cruz ;252;1;5
+14;591440;Bolivia Cochabamba ;447;1;5
+14;59167;Bolivia Mobile Entel ;738;1;5
+14;59169;Bolivia Mobile TIGO ;747;1;5
+14;592;Guyana ;1098;1;5
+14;592605;Guyana Mobile ;1105;1;5
+14;593;Ecuador ;490;1;5
+14;593222;Ecuador Quito ;490;1;5
+14;593270;Ecuador Fixed Etapa ;350;1;5
+14;5939;Ecuador Mobile ;500;1;5
+14;593939;Ecuador Mobile Claro ;489;1;5
+14;5939586;Ecuador Mobile Movistar ;489;1;5
+14;595;Paraguay ;133;1;5
+14;59594;Paraguay Mobile ;143;1;5
+14;595971;Paraguay Mobile Personal ;81;1;5
+14;598;Uruguay ;231;1;5
+14;5982;Uruguay Montevideo ;151;1;5
+14;5989;Uruguay Mobile ;616;1;5
+14;59891;Uruguay Mobile Antel ;608;1;5
+14;59892;Uruguay Mobile Antel ;608;1;5
+14;59893;Uruguay Mobile Movistar ;432;1;5
+14;59894;Uruguay Mobile Movistar ;432;1;5
+14;59895;Uruguay Mobile Movistar ;432;1;5
+14;59896;Uruguay Mobile Claro ;342;1;5
+14;59897;Uruguay Mobile Claro ;342;1;5
+14;59898;Uruguay Mobile Antel ;608;1;5
+14;59899;Uruguay Mobile Antel ;608;1;5
+14;599;Netherlands Antilles ;397;1;5
+14;5993181;Netherlands Antilles Mobile ;518;1;5
+14;61;Australia ;81;1;5
+14;6116;Australia Mobile ;117;1;5
+14;61261;Australia City Group ;52;1;5
+14;6142;Australia Mobile ;117;1;5
+14;62;Indonesia ;169;1;5
+14;6222;Indonesia Bandung ;130;1;5
+14;63;Philippines ;446;1;5
+14;632220;Philippines BayanTel ;452;1;5
+14;64;New Zealand ;49;1;5
+14;6420;New Zealand Mobile ;157;1;5
+14;65;Singapore ;29;1;5
+14;658;Singapore Mobile ;29;1;5
+14;66;Thailand ;35;1;5
+14;6660;Thailand Mobile ;83;1;5
+14;6721;Antarctica ;3280;1;5
+14;673;Brunei ;98;1;5
+14;673228;Brunei Mobile ;127;1;5
+14;67371;Brunei Mobile ;127;1;5
+14;67372;Brunei Mobile ;127;1;5
+14;67377;Brunei Mobile ;127;1;5
+14;6738;Brunei Mobile ;127;1;5
+14;679;Fiji ;1128;1;5
+14;67958;Fiji Mobile ;1063;1;5
+14;682;Cook Islands ;3108;1;5
+14;6825;Cook Islands Mobile ;2852;1;5
+14;685;Western Samoa ;5457;1;5
+14;7;Russia - Fixed ;122;1;5
+14;7010;Russia ;116;1;5
+14;793;Russia - Mobile Megafon ;162;1;5
+14;81;Japan ;73;1;5
+14;8150;Japan IP Phone ;73;1;5
+14;8170;Japan Mobile ;142;1;5
+14;82;South Korea ;54;1;5
+14;82102;South Korea Mobile ;67;1;5
+14;8412;Viet Nam Mobile ;284;1;5
+14;84186;Viet Nam Mobile ;284;1;5
+14;850;North Korea ;1718;1;5
+14;852;Hong Kong ;69;1;5
+14;85217;Hong Kong Mobile ;88;1;5
+14;855;Cambodia ;230;1;5
+14;8551;Cambodia Mobile ;225;1;5
+14;855236;Cambodia Fixed Viettel ;289;1;5
+14;86;China ;34;1;5
+14;8613;China Mobile ;34;1;5
+14;880;Bangladesh ;117;1;5
+14;88011;Bangladesh Mobile ;117;1;5
+14;8802;Bangladesh Dhaka ;118;1;5
+14;88031;Bangladesh Chittagong ;125;1;5
+14;886;Taiwan ;346;1;5
+14;886906;Taiwan Mobile ;381;1;5
+14;90;Turkey ;396;1;5
+14;90212;Turkey Istanbul ;110;1;5
+14;90216;Turkey Istanbul ;110;1;5
+14;90232;Turkey Izmir ;102;1;5
+14;90242;Turkey Antalya ;101;1;5
+14;90312;Turkey Ankara ;100;1;5
+14;90444;Turkey 444 Services ;125;1;5
+14;9051;Turkey Mobile ;164;1;5
+14;91;India ;114;1;5
+14;91700;India Mobile ;72;1;5
+14;91790;India Ahmedabad ;114;1;5
+14;91802;India Bangalore ;114;1;5
+14;92;Pakistan ;181;1;5
+14;9251;Pakistan Islamabad ;181;1;5
+14;93;Afghanistan ;878;1;5
+14;9374;Afghanistan Mobile ;580;1;5
+14;962;Jordan ;476;1;5
+14;962745;Jordan Mobile ;408;1;5
+14;963;Syria ;292;1;5
+14;96392;Syria Mobile ;496;1;5
+14;964;Iraq ;577;1;5
+14;9641;Iraq Baghdad ;606;1;5
+14;967;Yemen ;643;1;5
+14;96770;Yemen Mobile ;637;1;5
+14;970;Palestine ;687;1;5
+14;97056;Palestine Mobile ;779;1;5
+14;97059;Palestine Mobile ;779;1;5
+14;971;United Arab Emirates ;676;1;5
+14;9715;United Arab Emirates Mobile ;716;1;5
+14;972;Israel ;22;1;5
+14;972151;Israel Mobile ;86;1;5
+14;973;Bahrain ;427;1;5
+14;9737111;Bahrain Boadband Telecom ;315;1;5
+14;974;Qatar ;682;1;5
+14;97431;Qatar Mobile ;741;1;5
+14;975;Bhutan ;232;1;5
+14;97516;Bhutan Mobile ;222;1;5
+14;976;Mongolia ;75;1;5
+14;97650;Mongolia Mobile ;77;1;5
+14;977;Nepal ;450;1;5
+14;9771;Nepal Kathmandu ;462;1;5
+14;977960;Nepal Mobile ;469;1;5
+14;98;Iran ;488;1;5
+14;9891;Iran Mobile ;607;1;5
+14;994;Azerbaijan ;1305;1;5
+14;994400;Azerbaijan Mobile ;1439;1;5
+14;995;Georgia ;528;1;5
+14;9955;Georgia Mobile ;888;1;5

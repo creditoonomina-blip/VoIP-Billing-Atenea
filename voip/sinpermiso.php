@@ -1,0 +1,4 @@
+
+<?php
+?>
+No tienes permisos para acceder a este modulo.
